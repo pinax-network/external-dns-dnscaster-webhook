@@ -5,19 +5,20 @@ metadata:
     namespace: kube-system
 type: Opaque
 stringData:
-    API_KEY: ENC[AES256_GCM,data:AFyTEB0Ith9ARNpKZ6ViUjv88FUeKyRD/oi9H8W8astZxKkj,iv:YCXowfXbTzk8h4MTC37WOX2dAWxw70Ia1jc+67DT5B8=,tag:f/MMx8XbBmWEf1zJDZnzXg==,type:str]
+    API_KEY: ENC[AES256_GCM,data:BGSXZ34ynz8+lJB0uULekZFlFiA2wBaVaNRGXZjuFHM02ftn,iv:YCXowfXbTzk8h4MTC37WOX2dAWxw70Ia1jc+67DT5B8=,tag:xaigH3usJEjFj2guIWd/sg==,type:str]
 sops:
     age:
         - enc: |
             -----BEGIN AGE ENCRYPTED FILE-----
-            YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSA5QWpWYk1XbG9hMzQ4b1FM
-            K1BDMVJBVGlkSlVMZ0JHOFJBZXN4ZG5uaDJ3CjNuRy9ndmlJT01ERlhCU2tubm1D
-            dTRDMGZHeHFxTnM0Umc4anVYMmJHM00KLS0tIHhpRk5FUExFRGZKZWRYNHdZdUdW
-            bHpjKzEzakNsMC8wbUtVTXA5UkY3V0kKVsa6LXptPEgUP2Ec3J4w/CLLkpcfwSlA
-            6Tlop5fsedZgeT6YqKL1QVZ4/3cdQoZTHbsg3GXcopNJmHivQaurIQ==
+            YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IHBpdi1wMjU2IC91eE9IQSBBcXo5ZHQz
+            Mk50aUE1Y0E2MHVHZXRvRzAybGpDcmZQTXkrZXdTR1FFZHpSOQp5cVdON2htWTAx
+            MTJSTDlJd0JHdVgyYW9XWmxmQnVBdzIwa1lhRktocmE4Ci0tLSBKM0sxeXJzb1ZN
+            QWxHd0g1bmNub1dLVnF2RkFRTlFUQWJraCtWUUlRU0JjCjxHKp5UssW4qT4VQCZD
+            kDrx+J5TjQ2k8IEsFprp4PExwlwJhbplpKNiwvO89h23ttPOgEU1erePcS/2Gn5Y
+            07k=
             -----END AGE ENCRYPTED FILE-----
-          recipient: age1w25xrwp4207snq0nr7ext6slkph3n5zw0u6t358k46p7v9zx0udstxpw5c
+          recipient: age1yubikey1qfvn5twkzuygk46gtqr3sxzzjugm2wfmltqdxsa23lrf96ffnpqecdlfegf
     encrypted_regex: ^(data|stringData)$
-    lastmodified: "2026-09-22T16:54:39Z"
-    mac: ENC[AES256_GCM,data:0dAetl7jU7btwMu3AwNiOjceylhpQRmKNPOXTAQ3i0d2vtcO5h0GqXFAyLNcR45GwjqyOtg2qGMVJD9Xh6QNW4bzb5igU7NSWI8lU5D0mFL6lgLfswmkCRuSLmCYfZOBTExm6n/AMPkEqZajWJJtwm1NBgkiMboMLUJd64UU4wU=,iv:mmQTom+K/oZAw1/K5wf6rZJmNJVKVyys/TOCtcVcuuY=,tag:FtWXxhKyofJiv9SgFvLhNQ==,type:str]
+    lastmodified: "2026-11-30T21:30:49Z"
+    mac: ENC[AES256_GCM,data:RYf/M9kVD1K+KoVlvfPKKDVSrJeD7ZV4+epqXTP5c8XTQy6XKqnM5z1sxgbDstJAiGcSQpOQEoyLnOolX3Wa6UmEI5ncwIO+veiHI6XXDZPBoacp3NEL3hGj3EWJqtz9Tbw/OzgFO/GZEDcL7h5aFPNfeHbbw3YiG1hV7xHtHhc=,iv:7Hj0NHswsmjBjBPau/V6AwSnqeEBsCVtVPX+TlMcQBM=,tag:BRSJSLV8DyGVU3xcK8WlAw==,type:str]
     version: 3.12.1
